@@ -118,6 +118,17 @@ header h1 {
   color: #503c2c;
   transition: color 0.3s;
 }
+a {
+  text-decoration: none;
+}
+
+.list-of-dogs li a{
+  color:#503c2c;
+}
+.list-of-dogs li a:hover {
+  color: #d87b47;
+  text-decoration: underline;
+}
 
 .list-of-dogs li:hover {
   color: #d87b47;
@@ -163,4 +174,19 @@ section p {
   border-radius: 15px;
   box-shadow: 0 4px 10px rgba(0,0,0,0.2);
   display: inline;
+}
+
+.social-links{
+  text-align: center;
+  
+  
+  
+  padding: 20px;
+  margin-top: 30px;
+
+  /*width: 30px;
+  height: 30px;*/
+}
+.dog-logo{
+  background-image: url(pictures/logoimg.jpeg);
 }
